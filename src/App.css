@@ -1,0 +1,69 @@
+#root {
+  width: 100vw;
+}
+
+.main_content {
+  width: 1174px;
+  margin: 0 auto;
+}
+
+.header span {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: 7%;
+  color: #868686;
+}
+
+.Movie_list {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.movie_img {
+  position: relative;
+  cursor: pointer;
+}
+
+.movie_episode {
+  position: absolute;
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 1.13;
+  color: #FFFFFF;
+  bottom: 8px;
+  left: 45px;
+  z-index: 1;
+}
+
+.movie_name {
+  display: block;
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 16px;
+  line-height: 1.13;
+  color: #FFFFFF;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.movie_item_overlay {
+  width: 170px;
+  height: 204px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(29, 29, 29, 0) 0%, #0F1E29 100%);
+  position: absolute;
+  bottom: 0px;
+
+}
+
+.movie_item {
+  cursor: pointer;
+}

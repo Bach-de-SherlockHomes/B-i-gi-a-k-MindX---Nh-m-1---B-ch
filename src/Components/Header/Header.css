@@ -1,0 +1,24 @@
+.header {
+  margin-top: 23px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 141px;
+}
+
+.headerInput {
+  width: 354px;
+  height: 48px;
+  gap: 10px;
+  border-radius: 37px;
+  opacity: 1;
+  background-color: #374151;
+  border: none;
+}
+
+
+
+.headerInput {
+  padding-left: 20px;
+  color: white;
+}
